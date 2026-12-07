@@ -2,3 +2,9 @@
 name = "SigmaOS-dots-configuration"
 tier = 3
 description = "Dotfiles manager (omadots-style)"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-dots"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-dots (working implementation); repo archived (reversible via unarchive)."
