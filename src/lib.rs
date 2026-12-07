@@ -10,11 +10,20 @@ pub struct DotfilesManager {
 }
 
 impl DotfilesManager {
-    pub fn new() -> Self { Self { mappings: Vec::new() } }
-    pub fn add_link(&mut self, src: &str, tgt: &str) {
-        self.mappings.push(DotfileMapping { source: src.into(), target: tgt.into() });
+    pub fn new() -> Self {
+        Self {
+            mappings: Vec::new(),
+        }
     }
-    pub fn count(&self) -> usize { self.mappings.len() }
+    pub fn add_link(&mut self, src: &str, tgt: &str) {
+        self.mappings.push(DotfileMapping {
+            source: src.into(),
+            target: tgt.into(),
+        });
+    }
+    pub fn count(&self) -> usize {
+        self.mappings.len()
+    }
 }
 
 #[cfg(test)]
@@ -25,7 +34,10 @@ mod tests {
         // Arrange
         let mut dm = DotfilesManager::new();
         // Act
-        dm.add_link("configs/alacritty.toml", "~/.config/alacritty/alacritty.toml");
+        dm.add_link(
+            "configs/alacritty.toml",
+            "~/.config/alacritty/alacritty.toml",
+        );
         // Assert
         assert_eq!(dm.count(), 1);
     }
