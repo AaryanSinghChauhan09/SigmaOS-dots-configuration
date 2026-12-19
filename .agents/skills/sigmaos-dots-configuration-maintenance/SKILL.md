@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dots-configuration-maintenance
-description: Maintain SigmaOS-dots-configuration (system): Dotfiles manager (omadots-style)
+description: "Maintain SigmaOS-dots-configuration (system): Dotfiles manager (omadots-style)"
 ---
 
 # SigmaOS-dots-configuration Maintenance & Parity Skill
