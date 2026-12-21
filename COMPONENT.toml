@@ -8,3 +8,6 @@ status = "consolidated"
 into = "SigmaOS-dots"
 date = "2026-12-07"
 note = "Thin scaffold/placeholder consolidated into SigmaOS-dots (working implementation); repo archived (reversible via unarchive)."
+
+[maturity]
+status = "implemented"
