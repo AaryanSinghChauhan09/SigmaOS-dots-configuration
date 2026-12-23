@@ -2,6 +2,7 @@
 name = "SigmaOS-dots-configuration"
 tier = 3
 description = "Dotfiles manager (omadots-style)"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
