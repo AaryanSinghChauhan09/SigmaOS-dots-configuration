@@ -3,6 +3,7 @@ name = "sigmaos_dots_configuration"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-dots-configuration"
 description = "Dotfiles manager (omadots-style)"
 
 [dependencies]
